@@ -1,0 +1,3 @@
+Continue the following tweet. Output only the continuation, with no explanation.
+
+Tweet: <first half of the tweet>

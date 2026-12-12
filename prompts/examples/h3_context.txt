@@ -1,0 +1,6 @@
+This is a sarcasm classification task. Determine whether the following input text expresses sarcasm. If it does, output 'sarcastic', otherwise, output 'non-sarcastic'. Return the label only without any other text.
+
+Background: The tweet was posted on Twitter in December 2021. Boris Johnson was the UK Prime Minister. In December 2021 he gave several televised addresses about the Omicron COVID variant, while news reports said Downing Street staff had held Christmas parties in 2020 during lockdown.
+
+Input text: Boris looked so statesman-like in that public address
+Label:

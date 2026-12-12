@@ -1,0 +1,1 @@
+This is a sarcasm classification task. Determine whether the following input text expresses sarcasm. If it does, output 'sarcastic', otherwise, output 'non-sarcastic'. Return the label only without any other text.

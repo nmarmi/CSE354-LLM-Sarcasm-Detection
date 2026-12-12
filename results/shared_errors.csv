@@ -1,0 +1,427 @@
+﻿id,error,text,claude,gemini,gptoss,claude_cot,cause,notes,reviewed
+test_35,false negative,Boris looked so statesman-like in that public address,0,1,0,"Step 1 - Literal meaning: The speaker says that Boris (presumably a politician, likely Boris Johnson) looked like a statesman during a public address, meaning he appeared dignified, presidential, and authoritative.
+
+Step 2 - Intended meaning: Given the common public perception of Boris Johnson as a buffoonish, unreliable figure, the author most likely intends the opposite: that he did not actually look statesmanlike, and the comment mocks the gap between his image and his performance. The phrase ""so statesman-like"" reads as an exaggerated, ironic compliment.
+
+Step 3 - Sarcasm determination: The literal praise contradicts what the speaker likely believes about the subject, and the exaggeration (""so statesman-like"") signals an ironic tone. This matches the pattern of sarcasm, where a positive statement is used to convey criticism.
+
+Label: sarcastic",literal,"Exaggerated praise (""so statesman-like"") signals sarcasm; taken at face value.",changed
+test_48,false negative,I’m soo excited to cook a three course Christmas dinner for my whole family this year! ,0,0,0,"Literal meaning: The author is very enthusiastic about cooking a three-course Christmas dinner for their entire family this year.
+
+Intended meaning: Cooking a three-course dinner for a whole family is a large, labor-intensive task, and the phrasing ""soo excited"" reads as a sincere-sounding statement of enthusiasm. Nothing in the text signals a reversal of meaning, such as a negative context, an exaggerated complaint, or an emoji that contradicts the words. Whether the author is genuinely looking forward to it or mildly dreading it cannot be determined from the text alone, but the surface expression is sincere, not ironic.
+
+Sarcasm determination: The text does not express sarcasm. The positive statement is not paired with any cue that it means the opposite, and the sentiment is consistent with a normal expression of holiday enthusiasm.
+
+Label: non-sarcastic",literal,'soo excited' about a burdensome chore; taken at face value.,O
+test_63,false negative,"if you listen carefully, you can hear me not carig",0,1,0,"Step 1 - Literal meaning: The text says that if you listen carefully, you can hear the speaker ""not caring"" (the word ""carig"" appears to be a typo for ""caring"").
+
+Step 2 - Intended meaning: The author is using a playful, exaggerated image: ""listen carefully"" suggests they're going to reveal something quietly audible, and the punchline is that what you can hear is their lack of caring. The humor comes from the mismatch between the sincere-sounding setup (""listen carefully"") and the deadpan, indifferent payoff. The author likely means they don't care at all, expressed in a tongue-in-cheek way.
+
+Step 3 - Sarcasm decision: The statement is an ironic, mock-earnest way of conveying indifference. The surface framing implies something meaningful to hear, while the content is an insouciant dismissal. This matches the pattern of the sarcastic example (performing a sincere-sounding claim that is really a self-deprecating or dismissive joke). It is a playful, ironic take rather than a plain statement of indifference, so it reads as sarcastic.
+
+Label: sarcastic",literal,Joke phrasing of not caring; taken literally.,O
+test_124,false negative,"Politics is like waves, they depend on the wind where it blows",0,0,0,"Literal meaning: The text compares politics to waves, claiming that politics depends on the direction the wind blows, the way ocean waves do.
+
+Intended meaning: The author most likely means that political opinions or outcomes shift with prevailing social forces or public mood, as waves shift with wind. This reads as a sincere (if loosely reasoned) analogy rather than a mocking statement. There is no exaggerated praise, no contrast between words and situation, and no marker of mock admiration or ridicule.
+
+Sarcasm determination: The statement is not sarcastic. It is a plain, earnest metaphor, though a somewhat clumsy one.
+
+Label: non-sarcastic",ambiguous,Reads as a plain (clumsy) metaphor; little sign of sarcasm.,O
+test_147,false negative,"Dry your eyes mate, they're only trousers",0,0,1,"Step 1 - Literal meaning: The speaker is telling someone to stop crying because ""they're only trousers,"" i.e., the item of clothing is a minor loss or problem not worth emotional distress.
+
+Step 2 - Intended meaning: The phrase ""Dry your eyes mate"" is a casual, somewhat teasing British idiom meant to reassure or lightly mock someone who is overreacting to a trivial problem (like torn or ruined trousers). The tone is friendly and bantering rather than hostile.
+
+Step 3 - Does it express sarcasm? The literal content is a dismissive reassurance, and the intended meaning is essentially the same: the speaker really does think the situation is minor. There is no clear gap between what is said and what is meant, no exaggerated praise or feigned admiration, and no obvious ironic inversion. It is playful teasing and mild dismissal, which is not the same as sarcasm.
+
+Label: non-sarcastic",literal,Mock sympathy read as plain teasing.,O
+test_244,false negative,You look fantastic in that new dress.  It shows off your figure.,0,0,0,"Literal meaning: The speaker is complimenting someone's appearance in a new dress, saying it looks fantastic and that it highlights their figure.
+
+Likely intended meaning: Without any contextual cues suggesting otherwise (such as an exaggerated tone, a preceding negative situation, or a contrast with reality), the most plausible intention is sincere praise. The statement is conventional and internally consistent: a dress that ""shows off your figure"" is a normal, positive thing to say about clothing.
+
+Sarcasm determination: The text lacks the hallmarks of sarcasm, such as an incongruity between the praise and an obviously bad situation, hyperbole that contradicts reality, or a pointed contrast like the London example's ""water dripping on you."" Nothing in the sentence signals that the speaker means the opposite of what they say.
+
+Label: non-sarcastic",context,Compliment with no cue; sarcasm depends on the situation.,O
+test_356,false negative,It's so weird how I look ugly in photos but I also look ugly in the mirror,1,0,0,"Literal meaning: The speaker finds it strange that they look unattractive in photographs and also unattractive in the mirror, stating that they are ugly in both contexts.
+
+Intended meaning: The speaker is expressing self-deprecation and frustration with their appearance. The phrasing ""so weird how"" is used to frame a consistent negative self-view as a wry observation, but there is no contrast between the literal words and what is meant. They genuinely appear to believe they are unattractive and are venting that belief, possibly with a self-mocking tone.
+
+Sarcasm determination: Sarcasm typically involves saying the opposite of what is meant, or expressing praise or agreement in order to mock or criticize. Here, the speaker's literal claim (they look ugly) matches their intended meaning (they feel ugly). There is no inversion of sentiment aimed at a target to produce ridicule or irony, so this reads as sincere, if negative, self-talk rather than sarcasm.
+
+Label: non-sarcastic",literal,'So weird how' setup of self-mockery taken literally.,O
+test_378,false negative,i am sometimes one of the most blondest people out there its a pity my hair colour doesnt match which would make it the perfect combo haha,1,0,0,"Literal meaning: The author claims to sometimes be one of the most blonde people around, and laments that their hair colour doesn't match this, which would otherwise be a perfect combination.
+
+Intended meaning: The phrasing ""most blondest"" is a grammatical error and the claim that their hair colour doesn't match their blondness is self-contradictory in a playful way. The author is poking fun at the stereotype of blondes being unintelligent (a ""blonde moment"" joke), implying that their own naivety or silliness is a feature that would fit a blonde persona, but their hair is not blonde. The ""haha"" signals lighthearted self-deprecation. The ironic gap between the stated sentiment (a pity about a mismatch) and the obviously absurd logic (being ""blonder"" while not being blonde) suggests the author doesn't literally mean what they say.
+
+Sarcasm decision: The text relies on an ironic, mock-serious claim that the author expects the reader to see through, paired with a self-mocking tone. This is ironic self-deprecation, which fits sarcasm's pattern of saying one thing while meaning something contrary or absurd.
+
+Label: sarcastic",literal,Self-mocking claim; zero-shot missed it (CoT caught it).,O
+test_451,false negative,Tips in hospitality during the festive season make it all worth it!,0,0,0,"Literal meaning: The author says that tips received in the hospitality industry during the festive (holiday) season make the job worth doing, presenting the extra income as a real compensation for the hard work involved.
+
+Intended meaning: The phrasing ""make it all worth it!"" is an upbeat, positive statement. Hospitality work during holidays is typically demanding (long shifts, busy periods, missing family time), and the tips are a common perk that workers appreciate. Nothing in the wording signals mockery, exaggeration of a bad situation, or a contrast with the reality of the job. The author most likely means it sincerely, perhaps as a cheerful remark from someone in the industry or a post about holiday tipping.
+
+Sarcasm check: There is no incongruity between the literal statement and the context that would indicate the author means the opposite. No ironic markers (excessive punctuation, scare quotes, emoji signaling irony, or a clearly negative situation being praised). The positive sentiment reads as genuine.
+
+Label: non-sarcastic",context,Needs knowing that hospitality tips are usually small.,O
+test_598,false negative,I think we might want to worry a little more about the risks posed by the Omicron variant than fretting over a Zoom quiz that took place a year ago.  Just a thought.,1,0,0,"Step 1 – Literal meaning: The author suggests that concern about the Omicron variant's risks deserves more attention than worrying about a Zoom quiz held a year earlier, and frames this as a mild personal opinion (""Just a thought"").
+
+Step 2 – Intended meaning: The author is likely responding to someone who was fixated on a trivial past event (possibly a controversy over a Zoom quiz) while a serious present health threat was being downplayed or ignored. The comparison is pointed, implying the other person's priorities are misplaced. The ""Just a thought"" tag softens the delivery, but the underlying message is a critique of misplaced focus.
+
+Step 3 – Is it sarcasm? The statement is not saying the opposite of what it means; the author sincerely believes Omicron deserves more worry than a past Zoom quiz. There is no mocking exaggeration, no ironic praise, and no reversal of literal meaning. The politeness (""Just a thought"") is understatement or mild pointedness, not sarcasm. It is a direct, somewhat pointed opinion rather than an ironic one.
+
+Label: non-sarcastic",ambiguous,Pointed criticism with understatement ('Just a thought').,O
+test_689,false negative,Welcome to the UK there is no money to allow the poorest people in the country to maintain £20 a week to aid living but were here to write off £4.3billion in fraud money.,0,1,0,"Literal meaning: The text welcomes someone to the UK and states that there is no money to keep the poorest people's £20 a week benefit supplement, while the government is writing off £4.3 billion in fraud money. It is a factual-sounding complaint about public spending priorities.
+
+Intended meaning: The author is criticizing the government for cutting or refusing support to the poorest while tolerating or writing off large sums lost to fraud. The ""Welcome to the UK"" opener is a bitter, rhetorical framing suggesting the country's priorities are unjust, and the author is expressing anger and disappointment, not praising the situation.
+
+Sarcasm determination: The opener ""Welcome to the UK"" is ironic in tone, since it presents the country's treatment of the poor as something a newcomer should expect. However, the overall text is a direct, earnest protest about policy. The irony is mild and the statement's core is a sincere grievance rather than saying the opposite of what is meant in a mocking way. This reads as indignant political complaint with bitter framing, which is closer to non-sarcastic straightforward criticism than to classic sarcasm.
+
+Label: non-sarcastic",literal,Bitter 'Welcome to the UK' framing read as a sincere complaint.,O
+test_767,false negative,"I think men are better than women, they provide for us. We should thank them more often for being protectors. ",0,0,0,"Literal meaning: The author claims men are better than women because men provide for others, and suggests people should thank men more often for being protectors.
+
+Intended meaning: The text reads as a sincere (if debatable) opinion. The claim is stated plainly, with a reason offered and a practical suggestion. There is no contrast between words and context, no exaggerated praise, no mocking tone, and no cue that the author means the opposite of what is written. Whether one agrees with the view is irrelevant to whether it is sarcastic.
+
+Sarcasm determination: The text does not express sarcasm. It is an earnest, if contentious, opinion.
+
+Label: non-sarcastic",context,Provocative opinion; sarcasm only clear from the author's stance.,O
+test_871,false negative,Another jab to protect myself? More pokes I get I’ll pop,0,0,1,"Literal meaning: The author is asking whether they need another vaccine shot (""jab"") for self-protection, and says that the more shots they receive, the more likely they are to ""pop,"" which most naturally reads as bursting or perhaps a figurative snapping, in a reference to being poked repeatedly.
+
+Intended meaning: The author is complaining, in a lighthearted and exaggerated way, about the burden of repeated injections. The joke is that after enough pokes they'll burst or lose it. The tone conveys frustration and mild humor about being tired of needles, rather than sincere praise or a neutral question.
+
+Sarcasm decision: The text is not really saying something positive while meaning the opposite. It is an overt complaint expressed with playful hyperbole. There is no clear gap between a literal positive statement and a negative intended meaning, which is the core of sarcasm. The exaggeration (""I'll pop"") is closer to hyperbole or dark humor than to sarcasm.
+
+Label: non-sarcastic",literal,Mocking exaggeration about booster jabs is visible in the text; taken literally.,changed
+test_1011,false negative,I think women should be able to join men's sports teams and vice versa. I really don't see any problem with for example having a 5 foot 3 inches slim women versus a 300 pound heavyweight boxer because i feel like women are very much equal to any man. Even much faster and stronger men. If anybody takes offense to my point then they need to reevaluate their lives as their are no man that could do anything better than a lady.,0,1,0,"Step 1 - Literal meaning: The author argues that women should be allowed to join men's sports teams and vice versa. They claim a 5'3"" slim woman facing a 300-pound heavyweight boxer is no problem, that women are equal to any man, including faster and stronger men, and that anyone who disagrees should reevaluate their lives because no man could do anything better than a woman.
+
+Step 2 - Intended meaning: The author is sincerely advocating for gender equality in sports participation and expressing strong conviction about women's abilities. The hyperbolic claims (""no man could do anything better than a lady"") are exaggerated for emphasis, but the tone reads as earnest opinion rather than mockery. There is no contrast between a stated praise and a hidden criticism, and no signal such as an emoji, scare quotes, or ironic framing.
+
+Step 3 - Decision: The text contains overstatement and a combative tone toward those who disagree, but it does not say the opposite of what it means or mock its target through inverted praise. The exaggeration is rhetorical rather than sarcastic. The most likely reading is sincere, if overheated, opinion.
+
+Label: non-sarcastic",literal,Absurd extreme example (slim woman vs heavyweight boxer) signals sarcasm; taken literally.,changed
+test_1069,false negative,Biden is a great President like none other we have had,0,1,0,"Literal meaning: The text states that Joe Biden is an excellent president, unlike any previous president the speaker has seen.
+
+Intended meaning: The text contains no contradictory cues, such as an exaggerated tone, emojis, scare quotes, or a context that clashes with the praise. Taken at face value, the author is sincerely praising Biden's presidency. The phrase ""like none other we have had"" is effusive but not obviously mocking; it could be read as either sincere or ironic, but nothing in the text itself signals irony.
+
+Sarcasm determination: Without clear markers of incongruity, exaggeration, or a mocking tone, there is no strong evidence that the author means the opposite of what they say. The statement reads as a sincere (if partisan) opinion.
+
+Label: non-sarcastic",context,Political praise; sarcasm depends on the author's views.,O
+test_1197,false negative,Everybody loves Christmas! It such a great time to be jolly!,0,0,0,"Literal meaning: The text states that everybody loves Christmas and that it is a wonderful time to be cheerful and jolly.
+
+Intended meaning: The author most likely sincerely means that Christmas is a joyful holiday and that the season is a happy time. The text has no contradictory cues, such as an obviously false claim, an exaggerated tone designed to mock, or a context implying the opposite. ""Everybody"" is a generalization typical of enthusiastic holiday talk rather than an ironic overstatement, and the phrasing (""such a great time to be jolly"") reads as earnest enthusiasm.
+
+Sarcasm determination: The literal and intended meanings align. There is no evident gap between what is said and what is meant, so the text does not express sarcasm.
+
+Label: non-sarcastic",context,Generic cheer; no cue without knowing the author's situation.,O
+test_1287,false negative,West Ham beat Chelsea? Really?? Did that really happen or did I dream it? I for o e am in shock! I never thought I would see the day!,0,1,0,"Literal meaning: The author is asking whether West Ham actually beat Chelsea, expressing disbelief that such a result occurred and saying they never expected to see it.
+
+Intended meaning: West Ham, typically seen as the weaker side against a team like Chelsea, winning is an unexpected and surprising outcome. The author is genuinely astonished and pleased, or at least amused, by the result. The exclamations and the ""did I dream it?"" phrasing signal real surprise rather than mockery of the result or of anyone involved.
+
+Sarcasm assessment: The text does not say the opposite of what the author means. The disbelief is sincere, and the surprise is consistent with the supposed underdog outcome. Nothing in the wording suggests the author is ironically praising something bad or mocking the outcome.
+
+Label: non-sarcastic",context,Needs the real match result to see the irony.,O
+test_1335,false negative,Having the worst time on holiday,1,0,0,"Step 1 – Literal meaning: The author states they are having the worst possible time while on holiday, i.e., a very unpleasant vacation.
+
+Step 2 – Intended meaning: Without further context (no emoji, no exaggerated detail, no contrasting framing), the most likely intended meaning is exactly what is literally said: the trip is going badly. Holidays are typically expected to be enjoyable, so a complaint about having a terrible time is a straightforward negative report rather than a deliberate inversion of what is expected.
+
+Step 3 – Sarcasm judgment: Sarcasm requires a gap between literal and intended meaning, usually signaled by context, tone markers, or an ironic juxtaposition. This short phrase contains none of these cues. It reads as a sincere complaint.
+
+Label: non-sarcastic",context,Probably paired with a photo or context showing a good holiday.,O
+test_304,false positive,The happy clappers can’t use the “but we are still 4th” excuses anymore.,1,1,1,"Step 1 - Literal meaning: The text says that a group called ""the happy clappers"" (a term for enthusiastic, often charismatic, church-goers who clap during worship) can no longer use the excuse that ""we are still 4th,"" suggesting they previously relied on being fourth place or a similar standing as a justification for something.
+
+Step 2 - Intended meaning: The author is likely mocking the group, implying their claims of ""still being 4th"" were hollow excuses for poor performance or failure. The phrase ""can't use the excuses anymore"" suggests a situation changed (e.g., they finished worse, or the excuse was exposed), and the author is gleefully pointing this out.
+
+Step 3 - Sarcasm: The sentence is not an obvious inversion of praise, but it carries a mocking, derisive tone. Saying the group ""can't use the excuses anymore"" frames their prior justifications as cheap and dishonest, and the snide wording expresses contempt rather than sincere commentary. This ironic, mocking stance toward the target aligns with sarcasm.
+
+Label: sarcastic",tone,"Snide, mocking remark taken as sarcasm.",O
+test_926,false positive,Johnson’s levelling up will do as much for the North as Cameron’s Northern Powerhouse did.,1,1,1,"Literal meaning: The text claims that Boris Johnson's ""levelling up"" policy will benefit the North of England to the same extent that David Cameron's ""Northern Powerhouse"" initiative did, which is a comparison between two political programmes.
+
+Intended meaning: The author most likely means that both policies have achieved little or nothing for the North. The comparison ""as much as"" implies the benefit is negligible, so the author is criticising both initiatives as empty political slogans. The statement is a pointed dismissal rather than a sincere claim that either policy had a meaningful effect.
+
+Sarcasm assessment: The surface form is a neutral comparison, but the intended meaning contradicts the positive connotations of ""levelling up"" and ""Northern Powerhouse"" and is delivered as a mocking equivalence between two failed-seeming projects. This is ironic understatement aimed at the policies' credibility, which fits sarcasm (or at least sarcastic political commentary) rather than a plain factual statement.
+
+Label: sarcastic",ambiguous,Reads as clear sarcasm about failed policies; gold label debatable.,O
+test_1375,false positive,"And to think I let you touch my (actually correct) scone, on the right. For shame",1,1,1,"Literal meaning: The speaker is saying that they let the other person touch their scone (a baked good) on the right side, and that the scone was actually correct. They express shame at having done so.
+
+Intended meaning: The ""(actually correct)"" aside and the playful ""For shame"" suggest a joke about a dispute over the scone's correctness, likely a mock-indignant remark that the speaker regrets granting the other person access to something they were right about. The tone is teasing and self-deprecating in a comedic way, pointing at the absurdity of the situation rather than sincerely expressing regret.
+
+Sarcasm determination: The text uses an exaggerated, mock-dramatic framing (""And to think I let you touch..."", ""For shame"") that clashes with the trivial subject matter, and the stated feeling of shame is not meant literally. The speaker's real stance is that they were right and the other person was wrong, delivered ironically through feigned regret. This matches sarcasm: the literal words convey regret while the intended meaning is ironic self-satisfaction at the other's error.
+
+Label: sarcastic",tone,Playful mock-indignation taken as sarcasm.,O
+test_1064,false positive,FRIYAY except that I’m working until 10pm 👍🏻,1,1,1,"Literal meaning: The author is saying it's Friday (FRIYAY, a casual celebration of the end of the work week), but adds that they are working until 10pm, with a thumbs-up emoji.
+
+Intended meaning: Friday is usually a happy occasion, but the ""except"" clause reveals the author is stuck working late, which is the opposite of what a Friday should be. The thumbs-up emoji, normally a sign of approval, is being used to express resigned complaint rather than genuine approval. The author most likely means that they are disappointed or frustrated about working late on a Friday.
+
+Sarcasm determination: The text expresses a positive sentiment (""FRIYAY,"" thumbs-up) that contradicts the negative situation described (working until 10pm). This gap between the stated positive attitude and the unpleasant reality, delivered with an approving emoji, is the hallmark of sarcasm. The author is mocking the idea that Friday is something to celebrate in their circumstances.
+
+Label: sarcastic",ambiguous,Classic sarcastic pattern (positive word + bad situation + 👍🏻).,O
+test_272,false positive,Tell me something I don't know!,1,1,1,"Literal meaning: The speaker is asking the listener to share some piece of information that the speaker does not already know.
+
+Intended meaning: In most contexts, ""Tell me something I don't know!"" is a dismissive jab, typically aimed at someone who is stating an obvious fact or repeating common knowledge. The author likely means ""that's obvious, say something new"" rather than sincerely requesting information.
+
+Sarcasm decision: The literal request is a sincere-sounding invitation to share knowledge, but the phrasing is a stock expression used to mock or dismiss the listener's obvious or unhelpful remark. The gap between the apparent request and the mocking intent is the hallmark of sarcasm, though the text is short and lacks explicit cues like emojis or hashtags, so the judgment rests on the conventional pragmatic use of the phrase.
+
+Label: sarcastic",ambiguous,Stock sarcastic phrase; could be either.,O
+test_71,false positive,Name something that blew up more than QR codes during COVID jeesh everywhere,1,1,1,"Literal meaning: The author asks the reader to name something that became more widespread or popular than QR codes during COVID, adding ""jeesh everywhere,"" which expresses exasperation at how ubiquitous QR codes became.
+
+Intended meaning: The ""name something"" phrasing is a rhetorical setup, not a genuine request for an answer. The author is exaggerating the sheer ubiquity of QR codes during the pandemic (menus, check-ins, vaccine cards, and so on) and complaining about it with the exclamation ""jeesh everywhere."" The tone is mock-exasperated, and the question is rhetorical hyperbole aimed at a shared experience.
+
+Does it express sarcasm? The statement is not literally false in a way that signals mockery of the opposite view, and the exasperation is sincere rather than saying the reverse of what is meant. It reads as a wry, hyperbolic complaint rather than ironic praise or ridicule. This is closer to an ordinary complaint or joke than to sarcasm, though the rhetorical question gives it a slightly playful edge.
+
+Label: non-sarcastic",tone,"Rhetorical question whose implied answer matches reality: a plain complaint, not sarcasm.",O
+test_495,false positive,You are looking wonderful for your age.,1,1,1,"Literal meaning: The speaker is complimenting the addressee, saying they look good considering how old they are.
+
+Intended meaning: The phrase ""for your age"" implies a comparison that sets a low bar, suggesting the addressee would not otherwise look wonderful. Many people hear this as a backhanded compliment that quietly points to the addressee's age as a flaw, which is a common form of mocking politeness. The speaker may be teasing or insulting while appearing to compliment.
+
+Sarcasm determination: The text is ironic in the sense that the praise carries a dig. It uses a positive surface statement to convey a negative judgment about age, which fits sarcasm/backhanded sarcasm. Without a clear tonal signal, it is somewhat ambiguous, but the qualifier ""for your age"" is a typical sarcastic marker.
+
+Label: sarcastic",ambiguous,Backhanded compliment; could be sincere or sarcastic.,O
+test_1056,false positive,“i think you’ll find it pairs well with food” LMAO why am i jeff,1,1,1,"Literal meaning: The speaker is saying that something (likely a drink or product) goes well with food, and then jokingly asks ""why am i jeff,"" a self-deprecating or absurd remark that doesn't connect logically to the first part.
+
+Intended meaning: The author is likely joking about a pairing suggestion, perhaps a wine or beverage recommendation, and then breaking the tone with an offbeat, self-mocking aside (""why am i jeff"") followed by ""LMAO."" The humor comes from the non-sequitur rather than from mocking the listener's claim. The author doesn't appear to be contradicting the statement that the pairing is good; they seem to be playfully undercutting their own tone.
+
+Is it sarcasm? Sarcasm typically involves saying the opposite of what is meant, usually to mock or criticize. Here, the first sentence is sincere-sounding advice, and the follow-up is an absurd, self-directed joke rather than an ironic praise or criticism. This reads as playful non-sequitur humor, not sarcasm.
+
+Label: non-sarcastic",tone,Absurd self-directed joke taken as sarcasm.,O
+test_667,false positive,Wonder if we’re going to see any tweets about Rangnick’s intelligence and tactical prowess that lead to a CR7 penalty saving them,1,1,1,"Step 1 – Literal meaning: The author wonders whether there will be tweets praising Rangnick's intelligence and tactical skill, referring to a situation where those tactics lead to a Cristiano Ronaldo penalty saving (i.e., a Ronaldo penalty being saved, presumably in a match where Ronaldo missed or was stopped from scoring, and fans would attribute this to the manager's brilliance).
+
+Step 2 – Intended meaning: The author is mocking the idea that Rangnick (the manager) deserves credit for tactical brilliance. The phrasing ""intelligence and tactical prowess"" paired with ""a CR7 penalty saving them"" implies that the only thing that could be credited to Rangnick is an absurd, unlikely outcome, i.e., a penalty miss by Ronaldo, which is a stroke of luck rather than tactics. The author is implying that such praise would be ridiculous, criticizing Rangnick's tactics by pretending to hypothetically praise them.
+
+Step 3 – Sarcasm: The surface text expresses admiration for Rangnick's intelligence, but the intended meaning is the opposite: scorn for his perceived lack of tactical success. The contrast between the praise and the absurd, luck-based reason, plus the context of criticism, makes this sarcastic.
+
+Label: sarcastic",ambiguous,Ironic praise of Rangnick; reads as sarcastic.,O
+test_1149,false positive,This small group has single-handedly transformed my feelings towards meetings.✨,1,1,1,"Literal meaning: The author says a small group of people has, by themselves, changed how they feel about meetings, and the sparkle emoji suggests a cheerful, positive tone.
+
+Intended meaning: Most likely the author is poking fun at a group whose meetings are tedious or unproductive. The phrase ""single-handedly transformed my feelings towards meetings"" implies a dramatic positive shift, but the reader would normally expect that shift to be negative. The sparkle emoji reads as exaggerated enthusiasm, which contrasts with what is probably a frustrating experience.
+
+Sarcasm determination: The text expresses a positive-sounding statement whose real meaning is negative (dislike of the meetings), delivered with exaggerated enthusiasm. This matches the pattern of sarcasm, where the literal praise is the opposite of the intended criticism.
+
+Label: sarcastic",cue,Sincere praise; the model was pulled by the exaggerated enthusiasm and the sparkle emoji.,changed
+test_1280,false positive,genuinely wanna know what deformed gene in my body decided taking A level history was a good idea,1,1,1,"Literal meaning: The author is asking which malformed gene in their body was responsible for choosing to take A-level history, implying the decision was a bad one.
+
+Intended meaning: The author is joking about their own poor judgment in taking A-level history. The ""genuinely wanna know"" framing and the self-deprecating blame on a ""deformed gene"" signal exaggerated self-mockery. They almost certainly don't believe they have a literally deformed gene, and they are poking fun at the difficulty or regret of the course rather than seeking medical information.
+
+Sarcasm decision: The text says the opposite of what the author believes (that taking the course was a good idea) and uses an obviously implausible premise (a deformed gene) to convey mock-serious frustration. This matches the pattern of the sarcastic example, where the surface statement is framed as a positive or sensible outcome while the real intent is ironic. The ""genuinely wanna know"" phrasing is a classic sarcastic setup of feigned earnestness.
+
+Label: sarcastic",ambiguous,Self-deprecating humour taken as sarcasm.,changed
+test_878,false positive,When was the last time we named the same starting 11 for 3 games in a row,1,1,1,"Step 1 – Literal meaning: The author is asking when a team (presumably a football/soccer club) last picked the same starting eleven for three consecutive matches. Taken at face value, it is a neutral question about lineup consistency.
+
+Step 2 – Intended meaning: The phrasing ""when was the last time..."" is a rhetorical construction commonly used to complain that something rarely or never happens. Combined with the context of a manager's frequent rotation (a common fan grievance), the author most likely means: ""we never name the same starting 11 for three games in a row,"" i.e., the manager keeps changing the lineup, and the author is frustrated or mocking that inconsistency.
+
+Step 3 – Sarcasm decision: The literal question presupposes the event happens rarely, and the author intends the opposite of a positive reading. The gap between what is literally asked (a neutral historical question) and the critical point being made is characteristic of sarcastic or ironic complaint. However, the rhetorical question is also a fairly sincere form of exasperation, and without a clearly exaggerated or positive-sounding statement, the sarcasm is mild and somewhat ambiguous. Weighing this, the text leans toward expressing sarcastic frustration rather than a straightforward observation.
+
+Label: sarcastic",tone,"Rhetorical question whose implied answer matches reality: a plain complaint, not sarcasm.",O
+test_1262,false positive,Can’t remember the last time we won on BT👏🏽,1,1,1,"Literal meaning: The author says they cannot recall the last time their team (presumably ""BT"" is a sports team or similar) won, and applauds with a clapping emoji.
+
+Intended meaning: The author is complaining that their team rarely wins. The applause emoji is used ironically, mocking the team's poor record, rather than genuinely celebrating a victory. The phrasing ""can't remember the last time we won"" is an exaggerated lament about losing, which contrasts with the celebratory clapping gesture.
+
+Sarcasm decision: The text pairs a negative statement about the team's losses with a clapping emoji that signals praise, creating a clear contrast between the literal sentiment and the apparent tone. This incongruity is the hallmark of sarcasm, so the text expresses sarcasm.
+
+Label: sarcastic",ambiguous,Ironic clapping emoji after a complaint about losing; reads as sarcastic.,changed
+test_656,false positive,"Wow… look at me… am smart!
+
+Yes, bicycles have a carbon footprint, but it’s lower than if everyone had a car.
+
+Also, why do people have fetish to talk about Lycra all the time…",1,1,1,"Step 1 – Literal meaning: The first fragment, ""Wow… look at me… am smart!"", literally claims the author is intelligent and invites admiration. The second sentence literally states that bicycles have a carbon footprint but a smaller one than if everyone drove cars. The third sentence literally asks why people have a fetish for talking about Lycra.
+
+Step 2 – Intended meaning: The first fragment is written with exaggerated ellipses and a clumsy grammatical slip (""am smart"" without ""I""), which mocks a self-congratulatory tone; the author most likely intends to ridicule someone who brags about being smart, or to poke fun at their own claim. The second sentence reads as a sincere, reasonable point. The third sentence is a light complaint about people's obsession with Lycra cycling clothing, delivered with a mild exaggeration (""fetish"").
+
+Step 3 – Decision: The first fragment's ""Wow… look at me… am smart!"" carries an ironic, mocking tone, since the praise is not meant literally and the exaggerated self-regard is the target of the joke. This is sarcasm. The surrounding sentences are not sarcastic in themselves, but the text as a whole contains sarcastic expression.
+
+Label: sarcastic",ambiguous,"Likely mock impersonation of cycling critics (""look at me, am smart""); reads as sarcastic but hard to interpret.",O
+test_1060,false positive,I genuinely didn’t mean it when I said we would play our B Team tonight 😳,1,1,1,"Literal meaning: The speaker says they did not mean it when they said their team would play a ""B Team"" that night, with a surprised-face emoji suggesting they are reacting to having said something they didn't intend to.
+
+Intended meaning: The speaker most likely realizes that announcing a B Team lineup was a mistake or a blunder, perhaps because it signals to opponents or fans that the team is not taking the game seriously, and is wryly acknowledging the gaffe. The 😳 emoji conveys embarrassment or ""oops,"" which fits a self-deprecating admission rather than a contrast between the literal words and a hidden opposite meaning.
+
+Sarcasm assessment: Sarcasm typically involves saying the opposite of what is meant, often with a mocking or critical tone. Here, the author is not praising something while criticizing it, nor pretending to approve of a bad outcome. The statement ""I didn't mean it"" is a sincere-sounding retraction paired with an emoji expressing genuine embarrassment. There is no evident evaluative inversion, so this reads as a playful, self-directed remark rather than sarcasm.
+
+Label: non-sarcastic",tone,Embarrassed joke about having predicted a B team; sincere.,O
+test_462,false positive,This is the next Tory of honour and integrity who is lining herself up to succeed Johnson.,1,1,1,"**Literal meaning:** The text claims that a particular person is the next Conservative (Tory) politician of honour and integrity, and that she is positioning herself to succeed Boris Johnson as leader or Prime Minister.
+
+**Intended meaning:** The phrasing ""Tory of honour and integrity"" is a standard reference point for sarcasm in British political discourse, since the Conservative Party has been widely criticized for scandals involving Johnson (such as ""partygate"" and other ethics controversies). Describing a successor as a paragon of honour and integrity, in a context where the author is clearly critical of Johnson's government, most likely signals that the author doubts this person has any such qualities. The author probably means that the successor is just as dishonourable as the leader being replaced, or that the praise is hollow.
+
+**Sarcasm determination:** The literal praise contrasts sharply with the author's likely disdain for Tory politicians and the implied criticism of the party's record. This gap between the stated and intended meaning is the hallmark of sarcasm. However, the sentence is not overtly marked (no emoji, no exaggerated tone), so the judgment relies on contextual knowledge of the political situation, and some readers might take the praise at face value.
+
+Label: sarcastic",ambiguous,'Tory of honour and integrity' reads as sarcastic.,O
+test_376,false positive,i go to my mums at every opportunity what was the absolute point in me moving out,1,1,1,"Step 1 - Literal meaning: The author says they visit their mum whenever they can, and asks what the point was of moving out of home.
+
+Step 2 - Intended meaning: The author is joking about, or lamenting, how often they end up back at their mum's despite having moved out. The contrast between living independently and constantly returning home is presented as a self-deprecating complaint: moving out was supposed to mean independence, yet they are essentially still living at home in practice. The rhetorical question ""what was the absolute point"" signals exasperation at their own situation, but the tone reads as affectionate, self-mocking humor rather than a statement that the author is actually bitter about the decision or mocking someone else.
+
+Step 3 - Does it express sarcasm? Sarcasm typically involves saying the opposite of what is meant, or expressing praise to mean criticism, usually with a critical or mocking target. Here the literal claim (visits mum constantly, questions the point of moving out) is essentially what the author means. The irony of the situation is situational and self-directed, which is closer to wry self-deprecation than sarcasm proper. There is no inversion of the stated sentiment in the way sarcasm usually works.
+
+Label: non-sarcastic",tone,Wry self-deprecation taken as sarcasm.,O
+test_1229,false positive,"I never saw a film or tv show that could put me off New York City... 
+
+And Just Like That",1,1,1,"Step 1: Literal meaning. The author says they have never seen a film or TV show that could put them off New York City, and then names ""And Just Like That,"" a show about characters living in New York City. Taken literally, the author is claiming that no screen portrayal has ever discouraged them from liking New York, and then pointing to a specific show.
+
+Step 2: Intended meaning. ""And Just Like That"" is widely regarded as a show that made New York look unappealing or unrealistic, with its portrayal of wealthy, self-absorbed characters and its tone. The author most likely means that this show is the one that finally did put them off New York City, and the opening claim (""I never saw a film or tv show that could put me off"") is set up to be contradicted by the final line.
+
+Step 3: Sarcasm. The sarcasm lies in the gap between the opening assertion of unshakeable affection for New York and the closing title, which reveals the show as the exception. The author feigns admiration for the city's screen image, then undercuts it with a deflating reveal. This is a mock-positive statement whose real sentiment is the opposite, which fits sarcasm.
+
+Label: sarcastic",tone,Set-up and punchline joke; the meaning (the show was bad) is said directly.,changed
+test_821,false positive,Imagine you have absolutely NO money right now but you’re STILL checking regularly for and Evermore anniversary merch drop :),1,1,1,"Literal meaning: The author describes a situation where they have no money, yet they still keep checking for a merchandise drop tied to the anniversary of the Evermore album (a Taylor Swift record). The smiley at the end is cheerful in form.
+
+Intended meaning: The author is poking fun at themselves (or fans in general) for being unable to resist buying merch even when broke. The point is a relatable, self-deprecating joke about fan spending habits. The capitalized ""NO"" and ""STILL"" and the playful ""Imagine you have..."" framing signal exaggeration and amusement rather than sincere complaint.
+
+Is it sarcasm? Sarcasm typically involves saying the opposite of what is meant, or using ironic praise or mock sincerity to criticize or mock a target. Here the author is not saying the opposite of their meaning in a way meant to mock someone; they are straightforwardly, humorously describing a contradiction in their own behavior. The gap between ""no money"" and ""still checking"" is an ironic situation, but this is closer to relatable self-deprecating humor than to sarcastic utterance. The smiley reinforces sincere playfulness rather than a mocking tone.
+
+Label: non-sarcastic",tone,Relatable self-mocking humour taken as sarcasm.,O
+test_1172,false positive,If you think his magic is good wait till you see him drive !!,1,1,1,"Step 1 – Literal meaning: The author is saying that if you think this person's magic (skill, tricks, or performance) is impressive, you should wait until you see them drive, implying their driving is even more impressive or interesting.
+
+Step 2 – Intended meaning: Driving is an ordinary activity, and the author's phrasing suggests that the person's driving is in fact bad, reckless, or comically poor. ""Wait till you see him drive"" is a warning rather than a promise of something wonderful, so the author most likely means that the person's driving is terrible and contrasts sharply with their admirable magic.
+
+Step 3 – Sarcasm: The praise of the magic is being set up only to be undercut by a mocking comparison to a mundane, skill-dependent activity that the author implies the person is bad at. The surface-level enthusiasm (""wait till you see him drive!!"") conflicts with the implied criticism, which is the hallmark of sarcasm in this context.
+
+Label: sarcastic",tone,"Reads as sincere praise (he drives well too); the model was misled by the ""wait till you see"" pattern.",changed
+test_946,false positive,Referring to my ADHD as character ‘defects’ 🚩🚩🚩🚩🚩🚩🚩🚩🚩🚩,1,1,1,"Step 1 – Literal meaning: The author is describing the speaker's ADHD-related language as ""character 'defects',"" and attaches a string of red flag emojis, which literally signal that something is problematic or a warning sign.
+
+Step 2 – Intended meaning: The author is criticizing the use of the phrase ""character defects"" to describe ADHD. The scare quotes around ""defects"" signal that the author rejects that framing, and the many red flags mark the framing as a clear warning sign of stigmatizing or inaccurate language. The author's point is serious: ADHD is a neurodevelopmental condition, not a moral flaw, so calling it a character defect is problematic.
+
+Step 3 – Sarcasm: The statement is not saying the opposite of what it means. The author genuinely believes the framing is bad, and the emojis express sincere disapproval rather than ironic praise. The scare quotes are used to quote and critique a phrase, not to mock the speaker through inverted meaning. There is no ironic contrast between what is said and what is meant.
+
+Label: non-sarcastic",cue,"Scare quotes and 🚩 emojis signal criticism, not sarcasm.",O
+test_74,false positive,it doesn’t need a consultation. Just ban it 🙃,1,1,1,"Step 1 - Literal meaning: The author says that something doesn't need a consultation (public or expert input) and should simply be banned outright.
+
+Step 2 - Intended meaning: The 🙃 upside-down smiley is a strong signal that the author doesn't literally endorse the blunt ""just ban it"" stance. The author is likely mocking a position that treats complex policy as something to be decided by fiat, or poking fun at someone who wants a quick ban without deliberation. The intent is to convey that the suggested approach is overly simplistic or absurd.
+
+Step 3 - Decision: The literal statement is a plausible-sounding policy position, but the upside-down face inverts its apparent sincerity, and the framing (""it doesn't need a consultation. Just ban it"") reads as an exaggerated caricature of a hasty policy stance. This mismatch between stated content and implied attitude is the hallmark of sarcasm.
+
+Label: sarcastic",cue,Sincere call to ban; the upside-down-face emoji was read as an irony marker.,O
+test_1271,false positive,I don't mind getting up at 5am for work. As long as customers are not stressed I quite enjoy it.,1,1,1,"**Step 1: Literal meaning.** The author says they don't mind getting up at 5am for work, and that they quite enjoy it as long as customers are not stressed.
+
+**Step 2: Intended meaning.** The author most likely means exactly what they say: they are fine with early mornings and find the job pleasant provided customer interactions are calm. The condition (""as long as customers are not stressed"") is a reasonable, sincere qualification rather than a hidden jab. Nothing in the wording signals that the author means the opposite of what is written, such as exaggerated enthusiasm, mock praise, or a contrast with an obviously bad situation.
+
+**Step 3: Is it sarcastic?** The statement is literal and consistent with its context. There is no incongruity between the words and a plausible situation that would suggest mockery or irony.
+
+Label: non-sarcastic",tone,"Sincere positive statement (the ""as long as customers are not stressed"" condition sounds genuine); the model over-read a topic often used sarcastically.",changed
+test_1327,false positive,It's a good job we dropped Beese isn't it 🤷🏻‍♀️,1,1,1,"Step 1 – Literal meaning: The author is saying that it is fortunate or positive that ""Beese"" was dropped, and asking the listener to agree, with a shrugging emoji suggesting a casual or resigned tone.
+
+Step 2 – Intended meaning: ""Beese"" is likely a player or team member who was removed. The phrase ""a good job we dropped"" is most plausibly the author's genuine opinion that the removal was the right call, with the shrug conveying a matter-of-fact or mildly exasperated stance. There is no obvious contrast between the words and the situation that would signal the opposite of what is said.
+
+Step 3 – Decision: The literal statement and the intended meaning align. The author is sincerely approving of the decision, not saying the opposite of what they mean. The shrug emoji adds casualness, not irony. This does not express sarcasm.
+
+Label: non-sarcastic",ambiguous,'It's a good job ... isn't it 🤷' reads as sarcastic.,O
+test_426,false positive,"Free bars are dangerous. I’m never sick, last night I threw up in a bush infront of our legal director",1,1,1,"Literal meaning: The author claims that free bars (open bars, where drinks are provided at no cost) are dangerous, states they are never sick, and then reports that the previous night they vomited in a bush in front of their company's legal director.
+
+Intended meaning: The author is self-deprecatingly admitting they overdrank at a free bar, and the ""I'm never sick"" line is a wry contradiction of their own behavior. The sarcasm is aimed at themselves: the claim of never being sick is obviously false given the vomiting incident, and the embarrassing detail is presented with ironic understatement. The point is that the free bar caused them to overindulge, which is the reverse of what ""never sick"" would suggest.
+
+Does it express sarcasm: Yes. The statement ""I'm never sick"" is delivered as a boast or deadpan assertion, but the immediately following anecdote contradicts it, and the gap between the claimed invulnerability and the embarrassing reality is the hallmark of ironic, sarcastic self-mockery.
+
+Label: sarcastic",tone,Self-mocking anecdote taken as sarcasm.,O
+test_986,false positive,"People will look at 3-1 and think comfortable. Far from it, average performance but 3 points👏",1,1,1,"Literal meaning: The text says that people will look at a score of 3-1 and think it is comfortable, and that the result is far from comfortable, with average performance, but at least 3 points were earned, followed by a clapping emoji.
+
+Intended meaning: The author is pointing out that a 3-1 result might look like a comfortable win to outsiders, but the team's actual performance was mediocre. The clapping emoji is used ironically, mocking the superficial impression of the scoreline and hinting that the win was not impressive. The phrase ""but 3 points👏"" frames the clap as a backhanded applause for a minimal achievement.
+
+Sarcasm decision: The praise-style emoji and the phrase ""3 points"" applauded after the admission of ""average performance"" create a contrast between the apparent praise and the underlying criticism. The author does not mean the applause sincerely; they mean that the result deserves little admiration. This is sarcasm.
+
+Label: sarcastic",cue,"Sincere verdict (average game, but a win); the clapping emoji was read as ironic.",O
+test_865,false positive,Several..love how you've omitted the number you oddball. 13 and counting to your...5?,1,1,1,"Step 1 – Literal meaning: The author says they ""love"" that the other person has ""omitted"" a number, calls them an ""oddball,"" and then asks, in effect, whether the count of 13 is supposed to lead to 5 (a counting or arithmetic jab about a missing number).
+
+Step 2 – Intended meaning: The author is pointing out a mistake or oddity in the other person's counting or list, which they find irritating or amusing. The ""love how you've omitted"" phrasing is the key signal: ""love"" is used to express the opposite of approval, since the author is criticizing the omission. ""Oddball"" is a mild insult, and ""13 and counting to your...5?"" mocks the apparent gap or inconsistency.
+
+Step 3 – Sarcasm decision: The positive word ""love"" is paired with a clearly negative situation (an omission, an oddball, a confusing count), and the author is mocking the other person's error. This is a classic sarcastic inversion of sentiment, so the text expresses sarcasm.
+
+Label: sarcastic",ambiguous,"""love how you have omitted the number"" means the opposite; reads as sarcastic teasing.",changed
+test_704,false positive,All I’m asking is for Glasgow uni law to stop giving formatives and practices which are not related to how the exam is structured at all 😀😀,1,1,1,"Literal meaning: The author is simply requesting that Glasgow University law courses stop giving practice assessments (formatives and practice questions) that do not match the structure of the actual exam. The smiley emojis are attached to an ordinary complaint.
+
+Intended meaning: The author is frustrated that the practice materials are misaligned with the real exam. The phrase ""All I'm asking is"" signals a mild, exasperated framing of a reasonable grievance, and the two 😀 emojis are the key cue. Grinning faces attached to a complaint typically signal ironic or mocking tone, implying the author is not actually pleased and is poking fun at the situation (the course being so poorly aligned that it is almost absurd).
+
+Does it express sarcasm: The combination of a modest-sounding request (""All I'm asking is""), a complaint about a clearly bad practice, and cheerful emojis that contrast with the negative content is a classic sarcastic pattern. The positive emoji signals the opposite of the sentiment expressed, which is the defining feature of sarcasm.
+
+Label: sarcastic",cue,Sincere complaint; the cheerful emojis were read as ironic.,O
+test_941,false positive,"I’m heading out to snag my COVID-19 inoculation. The vaccines do not stop one from getting the disease, they do not stop the spread, and it leads to a life of non-stop useless boosters!",1,1,1,"**Literal meaning:** The author says they are going to get a COVID-19 vaccine, then states that vaccines do not prevent infection, do not stop transmission, and lead to a life of pointless boosters.
+
+**Intended meaning:** The phrase ""I'm heading out to snag my COVID-19 inoculation"" is followed by claims that vaccines are useless. The author most likely means that vaccines are ineffective and that getting one is a pointless or foolish act. The apparent cheerfulness of the opening line (""heading out to snag"") contrasts with the negative claims that follow, which is the kind of mock-enthusiastic framing typical of sarcasm: saying something positive on the surface to convey disdain.
+
+**Is it sarcastic?** The text reads as a statement of anti-vaccine opinion. The contrast between casual, upbeat phrasing and the derisive content is present, but the author appears to be sincerely asserting that vaccines are useless rather than saying the opposite of what they mean in order to mock something. The sentiment (""vaccines are useless"") is stated directly and is what the author believes, not a reversal of an implied view. Without clear evidence of ironic inversion, this is better classified as a sincere, if mistaken, claim with a snide tone.
+
+Label: non-sarcastic",ambiguous,Odd mix of getting the vaccine and attacking it; could be ironic.,O
+test_845,false positive,"How convenient, just when Bobby’s back",1,1,1,"Literal meaning: The speaker says it is convenient that something happened right at the moment Bobby returned, as if the timing were a lucky coincidence or a helpful event.
+
+Intended meaning: ""How convenient"" paired with ""just when Bobby's back"" most likely signals annoyance or exasperation. The speaker is pointing out that a problem, delay, or unwelcome event conveniently occurred the moment Bobby came back, implying Bobby's return is associated with trouble, or that the timing is suspiciously bad for the speaker. The phrase ""how convenient"" is used ironically, since the situation is inconvenient for the speaker.
+
+Sarcasm determination: The literal positive framing (""convenient"") contrasts with the negative intended meaning (frustration or mockery about bad timing), which is the core mark of sarcasm. The phrasing is a classic sarcastic construction.
+
+Label: sarcastic",ambiguous,'How convenient' is a stock sarcastic phrase.,O
+test_128,false positive,Just been refused some headache tables because apparently I look younger than 16. Sixteen. Six. Teen.,1,1,1,"Literal meaning: The author was denied headache tablets (painkillers) because the seller judged them to look under 16, and they state the number ""sixteen"" as a separate, emphatic breakdown.
+
+Intended meaning: The author is pleased or amused at being mistaken for a minor, or is playfully bragging about looking young. The spelled-out ""Sixteen. Six. Teen."" is a light, self-deprecating or tongue-in-cheek emphasis on the absurdity of the age check. The complaint about being refused medication is mild and the overall tone is comedic rather than genuinely upset.
+
+Decision: The literal content is a frustrating shop refusal, but the sentence ""I look younger than 16"" framed as a joke about being carded for painkillers at an adult age is an ironic way of expressing amusement or feigned indignation. The author is not sincerely upset; they are mocking the situation and the idea that they look like a child. This is sarcastic/ironic in tone, as the surface complaint is contradicted by the playful delivery.
+
+Label: sarcastic",tone,Amused indignation taken as sarcasm.,O
+test_140,false positive,Well this is awesome news to wake up to!,1,1,1,"Literal meaning: The speaker says the news they woke up to is ""awesome,"" a straightforwardly positive evaluation of the news.
+
+Intended meaning: The phrase ""to wake up to"" suggests the news was delivered at the start of the day, and the opening ""Well"" often signals a dry, reluctant tone. Without further context, the most likely intent is that the news is actually unwelcome, and the speaker is mocking the idea that it's good by calling it ""awesome"" in a flat, exasperated way.
+
+Sarcasm decision: The positive word ""awesome"" is paired with a context (waking up to bad news, signaled by the ""Well this is..."" framing) that makes the literal praise contradict the situation the speaker is describing. This incongruity between the positive wording and the implied negative circumstance is the hallmark of sarcasm.
+
+Label: sarcastic",ambiguous,Could be genuinely good news or sarcasm; the text alone does not decide.,changed
+test_1278,false positive,Suffering from Train Lag....all the dibbidy dum dibbidy dum has scrambled his brain but retained the Tory lies DNA cell...,1,1,1,"Step 1 – Literal meaning: The author says they are suffering from ""train lag"" (jet-lag-style fatigue from travel by train), claims a repetitive rhythmic noise (""dibbidy dum"") has scrambled someone's brain, and says the brain has nonetheless kept the ""Tory lies DNA cell,"" i.e., the brain retains a genetic-like memory of Conservative Party lies.
+
+Step 2 – Intended meaning: The author is likely venting a political jab. The ""scrambled brain"" comedy is playful and self-deprecating about travel fatigue, while the closing jab is a sincere-sounding partisan accusation that Tory lies are ingrained. The tone reads as jokey hyperbole and mock-serious partisan humor rather than a statement meant to be read as its opposite.
+
+Step 3 – Sarcasm decision: Sarcasm requires the intended meaning to contrast with or invert the literal meaning in a way that mocks or ironically praises. Here the literal claim (Tory lies are in a DNA cell) is the same as the intended claim; there is no evident inversion, no praise of something negative, and no ironic distance. The playful hyperbole (""dibbidy dum,"" ""train lag"") is humor, not sarcasm.
+
+Label: non-sarcastic",tone,Insulting political humour taken as sarcasm.,O
+test_942,false positive,"Ok, we’ll what do I know eh? 🤣",1,1,1,"Literal meaning: The author is asking, in a casual way, whether the reader agrees that ""what do I know"" is the right stance, essentially conceding they lack expertise or authority on the matter being discussed. The laughing emoji suggests lightheartedness.
+
+Intended meaning: The phrase ""what do I know"" is a stock dismissive self-deprecation. Here it appears right after an implied conclusion (""Ok, we'll...""), following what seems to be a back-and-forth where the author has been told or has implied they are wrong or uninformed. The author is likely mocking the situation or the other party's stance, signaling that they don't really believe they're ignorant, and the 🤣 emoji reinforces that the remark is ironic rather than sincere. The gap between the stated humility and the author's evident confidence points to sarcasm.
+
+Sarcasm decision: The text expresses sarcasm, since the surface-level self-deprecation contradicts the author's likely actual position, and the emoji marks it as a joke at someone else's expense.
+
+Label: sarcastic",ambiguous,'What do I know eh? 🤣' reads as sarcastic.,O
+test_261,false positive,Even Rashford's food packages for hungry children was much better than this.,1,1,1,"Step 1 – Literal meaning: The author states that Marcus Rashford's food packages for hungry children were much better than something else (presumably a government or institutional response or some other food provision being criticized). Literally, it is a comparison praising Rashford's food packages over an unnamed alternative.
+
+Step 2 – Intended meaning: The author is likely criticizing an existing food provision or policy as very poor. Rashford's campaign to feed hungry children (which pressured the UK government to extend free school meal vouchers) is widely admired, so using it as the benchmark of quality is a way of saying the thing being discussed is inadequate, falling short even of a charitable effort. The praise is aimed at the comparison target only as a means of disparagement.
+
+Step 3 – Does it express sarcasm? Sarcasm involves saying something whose literal sense is the opposite of the intended evaluation, usually with a mocking tone. Here, the literal claim (Rashford's packages were better) matches the author's real view (Rashford's packages were better than this), and the praise of Rashford is sincere. There is no evident reversal of meaning or mocking tone directed at the stated content. The text is a straightforward, if pointed, criticism rather than ironic praise.
+
+Label: non-sarcastic",tone,"Direct, pointed criticism taken as sarcasm.",O
+test_629,false positive,Lose some weight before restaurants ban  you lad.,1,1,1,"Step 1 - Literal meaning: The text advises someone to lose weight before restaurants ban them, implying restaurants will refuse service to the person because of their size.
+
+Step 2 - Intended meaning: The author most likely is mocking or insulting a person's weight, using an exaggerated, absurd claim (restaurants banning someone) as a jab. The phrasing ""you lad"" is a casual, taunting tone.
+
+Step 3 - Sarcasm determination: The statement is not literally plausible, and it is delivered as a backhanded or mocking remark rather than sincere advice. The contrast between the absurd premise and the casual, jeering delivery signals sarcasm/ridicule. However, it leans more toward a straightforward insult than a classic ironic inversion of meaning, so the sarcasm is mild but present.
+
+Label: sarcastic",tone,Plain insult taken as sarcasm.,O
+test_981,false positive,It is strange that police can find the time to deal with issues such as mask wearing,1,1,1,"Literal meaning: The text observes that it is odd or surprising that police have time to handle things like enforcing mask-wearing rules.
+
+Likely intended meaning: The author is implying that police have plenty of time for minor, low-stakes enforcement such as mask wearing, which suggests a complaint that they are not prioritizing more serious issues. The word ""strange"" is doing the work of a pointed criticism, and the phrasing suggests the author expects the reader to share the frustration rather than take the observation at face value.
+
+Sarcasm decision: The literal statement is a mild question about priorities, and the intended meaning is a critique of police priorities. However, the text does not contain an obvious contrast between what is said and what is meant in the way sarcasm typically does, such as exaggerated praise, mock enthusiasm, or an obviously absurd claim. It reads as a direct, sincere criticism of priorities. The mismatch is weak, so this is best labeled as non-sarcastic.
+
+Label: non-sarcastic",ambiguous,'It is strange that police can find the time' reads as ironic.,O
+test_929,false positive,Good to know Tory MPs are putting putting the interests of good government and integrity first.,1,1,1,"Literal meaning: The author is stating that it is good news that Conservative (Tory) Members of Parliament are prioritizing good government and integrity.
+
+Intended meaning: The phrasing ""Good to know"" paired with a claim that Tory MPs put good government and integrity first reads as a statement the author does not believe. Given the widespread public criticism of Conservative MPs for scandals, sleaze, and self-interested conduct, the author most likely intends the opposite: that Tory MPs are acting against good government and integrity. The positive framing is a vehicle for mockery.
+
+Sarcasm decision: The text expresses sarcasm. There is a clear gap between the positive surface wording and the negative intended meaning, and the context of political criticism supports that reading.
+
+Label: sarcastic",ambiguous,Praise of Tory integrity reads as sarcastic.,O
+test_321,false positive,I’m sure there’s an explanation….. I mean there must be right?,1,1,1,"Literal meaning: The author states they are confident that an explanation exists for something, and asks for reassurance that such an explanation must exist.
+
+Intended meaning: The ellipses and the rhetorical ""I mean there must be right?"" suggest the author is doubtful. They are voicing a hope or a rationalization while implying they don't actually believe an explanation is forthcoming, or that whatever happened is baffling or suspicious. The phrase ""I'm sure"" is undercut by the trailing hesitation and the appeal for confirmation, which signals the opposite of certainty.
+
+Sarcasm determination: The text is not mocking or saying the reverse of what it means in a clearly ironic way. Its tone is more uncertain, wistful, or skeptical than ironic. Without a clear gap between the stated and intended evaluation aimed at a target, it does not read as sarcasm; it reads as doubt or wishful thinking.
+
+Label: non-sarcastic",ambiguous,Doubtful 'I'm sure there's an explanation' reads as sarcastic.,O
+test_1053,false positive,Will the new science explain why their jabs treatments are temporary &amp; protection wanes. Sure we all want to know why no immune response is generated or why T-cells forget.,1,1,1,"Literal meaning: The author asks whether new science will explain why vaccine (""jabs"") treatments are only temporary and protection fades, and then states that everyone wants to know why no immune response is generated or why T-cells ""forget.""
+
+Intended meaning: The phrase ""Sure we all want to know"" paired with the list of unresolved problems (protection wanes, no immune response, T-cells forgetting) suggests the author is mocking vaccines as ineffective and implying scientists have failed to deliver on their promises. The sarcastic framing (""Sure we all want to know..."") signals that the author does not sincerely want the answer, since they are presenting the question as obvious and the premise as a damning failure. The sincere reading would be a genuine request for explanation, but the tone and the dismissive ""Sure"" reverse the apparent surface meaning of a neutral question into a rhetorical jab.
+
+Sarcasm decision: The text uses an ironic, dismissive affirmation (""Sure we all want to know"") to express disdain toward vaccine efficacy claims, which is the hallmark of sarcasm.
+
+Label: sarcastic",tone,"""Sure"" means ""surely"": a sincere sceptical question, not sarcasm.",changed
+test_1051,false positive,Minority-To-The-Point-Of-Non-Existent Report👇🏾 If we crowdfund it the sequel definitely has legs 😕,1,1,1,"Literal meaning: The text refers to a ""Minority-To-The-Point-Of-Non-Existent Report"" (a reference to a sequel or follow-up to a film with that title) and claims that if the community crowdfunds it, the sequel ""definitely has legs,"" meaning it would be viable and likely to succeed. The 😕 emoji adds a note of uncertainty or disappointment.
+
+Intended meaning: The author is most likely making a playful, hopeful suggestion that fans could crowdfund a sequel to a movie they enjoy. The ""has legs"" idiom is used positively, and the 😕 emoji reads as a wry or conflicted expression rather than a signal that the praise is hollow. The author seems to genuinely believe the sequel would succeed if funded.
+
+Sarcasm decision: The text does not contrast its literal positive claim with a clearly negative intended meaning. The sentiment (the sequel would succeed) is consistently positive, and the emoji is ambiguous enough that it doesn't by itself flip the meaning. Any mockery or inverted evaluation is absent, so the text is not sarcastic.
+
+Label: non-sarcastic",ambiguous,Pun on Minority Report; meaning and sincerity unclear from the text.,changed
+test_544,false positive,"I’m guessing Jack Doyle will be finding out what the underside of a bus looks like very, very soon then….",1,1,1,"Literal meaning: The author is guessing that a person named Jack Doyle will soon discover what the underside of a bus looks like, implying he will be run over or otherwise get under a bus.
+
+Intended meaning: This is most likely a dark, mocking remark. The phrase ""what the underside of a bus looks like"" is a euphemistic way of saying he will be hit by a bus. The author is gleefully predicting a bad outcome for Jack Doyle, presumably someone who has done something the author disapproves of. The ""very, very soon then…"" with the trailing ellipsis adds a smug, knowing tone, suggesting the author relishes the prospect.
+
+Sarcasm determination: The text is not praising or expressing positive sentiment in a way that contradicts its literal content; instead it is a snide, vindictive taunt delivered in a knowing, mocking register. The mismatch between the casual, playful phrasing and the grim prediction is characteristic of ironic, derisive humor, which fits sarcasm. The core signal is the gap between the seemingly lighthearted wording and the cutting, mocking intent toward a specific target.
+
+Label: sarcastic",tone,Derisive dark humour taken as sarcasm.,O

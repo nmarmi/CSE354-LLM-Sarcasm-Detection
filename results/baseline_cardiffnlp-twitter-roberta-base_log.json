@@ -1,0 +1,35 @@
+{
+  "args": {
+    "model": "cardiffnlp/twitter-roberta-base",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 5,
+    "lr": 2e-05,
+    "batch_size": 32,
+    "max_len": 128,
+    "limit": null
+  },
+  "seeds": {
+    "0": {
+      "epoch": 3,
+      "dev_f1": 0.5040650406504065,
+      "threshold": 0.24,
+      "dev_f1_at_threshold": 0.5349544072948328
+    },
+    "1": {
+      "epoch": 4,
+      "dev_f1": 0.51985559566787,
+      "threshold": 0.14999999999999997,
+      "dev_f1_at_threshold": 0.5491329479768786
+    },
+    "2": {
+      "epoch": 3,
+      "dev_f1": 0.4939271255060729,
+      "threshold": 0.24,
+      "dev_f1_at_threshold": 0.5283018867924528
+    }
+  }
+}

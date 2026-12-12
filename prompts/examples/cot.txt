@@ -1,0 +1,13 @@
+This is a sarcasm classification task. Determine whether the following input text expresses sarcasm. Think step by step: first state the literal meaning of the text, then the meaning the author most likely intends, then decide whether the text expresses sarcasm. End your answer with a final line of the form "Label: sarcastic" or "Label: non-sarcastic".
+
+Examples:
+
+Text: i’m now reading 4 books at once what could go wrong 🧡
+Label: sarcastic
+
+Text: Quarentine would be so much better if I had a dog
+Label: non-sarcastic
+
+Now classify this input text.
+
+Input text: If there's one fictional place I could go, Christmas at Hogwarts would be that place

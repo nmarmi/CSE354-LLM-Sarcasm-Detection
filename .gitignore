@@ -1,0 +1,25 @@
+# secrets: API keys live only in the local .env
+.env
+.env.*
+
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# build artifacts and run logs
+project_colab.zip
+baseline_outputs.zip
+logs/
+report/*.pdf
+~$*
+
+# course materials (not ours to redistribute)
+Project Report Template.docx
+project-ideas.pdf
+
+# report materials and annotation (kept local, not in repo)
+report/
+annotation/
+LLM Sarcasm Detection by Sarcasm Type.docx
+LLM Sarcasm Detection by Sarcasm Type.pdf

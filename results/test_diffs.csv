@@ -1,0 +1,13 @@
+comparison,diff,ci_low,ci_high,p_one_sided
+Claude: few-shot - zero-shot,0.008,-0.014,0.03,0.22
+Claude: CoT - zero-shot,0.122,0.091,0.153,0.0
+Claude: effort high - low,0.049,0.03,0.07,0.0
+Claude zero-shot - RoBERTa-large (3-seed mean),0.064,0.031,0.099,0.0
+Gemini: few-shot - zero-shot,0.004,-0.019,0.027,0.364
+Gemini: CoT - zero-shot,-0.008,-0.04,0.023,0.674
+Gemini: effort high - low,0.044,0.018,0.068,0.0
+Gemini zero-shot - RoBERTa-large (3-seed mean),0.189,0.149,0.229,0.0
+gpt-oss: few-shot - zero-shot,0.002,-0.019,0.022,0.4495
+gpt-oss: CoT - zero-shot,-0.047,-0.075,-0.02,0.9995
+gpt-oss: effort high - low,0.059,0.035,0.085,0.0
+gpt-oss zero-shot - RoBERTa-large (3-seed mean),0.117,0.083,0.152,0.0

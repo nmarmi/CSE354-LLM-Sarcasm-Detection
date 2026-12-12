@@ -1,0 +1,1 @@
+This is a sarcasm classification task. Determine whether the following input text expresses sarcasm. Think step by step: first state the literal meaning of the text, then the meaning the author most likely intends, then decide whether the text expresses sarcasm. End your answer with a final line of the form "Label: sarcastic" or "Label: non-sarcastic".

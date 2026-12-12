@@ -1,0 +1,19 @@
+model,type,n,recall,ci_low,ci_high
+Claude,sarcasm,713,0.777,0.748,0.808
+Claude,irony,155,0.748,0.677,0.813
+Claude,satire,25,0.8,0.64,0.96
+Claude,over_understatement,50,0.58,0.46,0.72
+Claude,rhetorical_question,101,0.713,0.624,0.802
+Claude,GAP over_understatement - rest,50,-0.203,-0.344,-0.069
+Gemini,sarcasm,713,0.721,0.689,0.753
+Gemini,irony,155,0.703,0.626,0.768
+Gemini,satire,25,0.76,0.56,0.92
+Gemini,over_understatement,50,0.44,0.3,0.58
+Gemini,rhetorical_question,101,0.614,0.515,0.713
+Gemini,GAP over_understatement - rest,50,-0.294,-0.442,-0.152
+gpt-oss,sarcasm,713,0.728,0.694,0.762
+gpt-oss,irony,155,0.723,0.652,0.787
+gpt-oss,satire,25,0.72,0.52,0.88
+gpt-oss,over_understatement,50,0.6,0.46,0.74
+gpt-oss,rhetorical_question,101,0.713,0.624,0.802
+gpt-oss,GAP over_understatement - rest,50,-0.134,-0.276,0.003

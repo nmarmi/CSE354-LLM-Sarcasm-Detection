@@ -1,0 +1,13 @@
+# Python 3.14. LLM experiments and analysis (local, CPU):
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
+python-dotenv==1.2.4
+tqdm==4.70.1
+anthropic==2.20.0
+google-genai==3.9.0
+groq==1.7.0
+# Fine-tuned baseline (run on a Colab T4 GPU; Colab's preinstalled torch was used there):
+torch==2.15.0
+transformers==5.27.0

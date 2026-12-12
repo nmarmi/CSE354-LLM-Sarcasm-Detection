@@ -1,0 +1,35 @@
+{
+  "args": {
+    "model": "roberta-large",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 5,
+    "lr": 1e-05,
+    "batch_size": 16,
+    "max_len": 128,
+    "limit": null
+  },
+  "seeds": {
+    "0": {
+      "epoch": 4,
+      "dev_f1": 0.48739495798319327,
+      "threshold": 0.06,
+      "dev_f1_at_threshold": 0.572347266881029
+    },
+    "1": {
+      "epoch": 5,
+      "dev_f1": 0.5538461538461539,
+      "threshold": 0.4499999999999999,
+      "dev_f1_at_threshold": 0.5555555555555556
+    },
+    "2": {
+      "epoch": 3,
+      "dev_f1": 0.528052805280528,
+      "threshold": 0.5099999999999999,
+      "dev_f1_at_threshold": 0.5351170568561873
+    }
+  }
+}

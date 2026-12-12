@@ -1,0 +1,54 @@
+id,group,context
+test_9,missed,
+test_35,missed,"Boris Johnson was the UK Prime Minister. In December 2021 he gave several televised addresses about the Omicron COVID variant, while news reports said Downing Street staff had held Christmas parties in 2020 during lockdown."
+test_48,missed,
+test_63,missed,
+test_124,missed,
+test_147,missed,
+test_244,missed,
+test_260,missed,"Norfolk is a county in eastern England. In December, weather in England is usually cold, grey and wet."
+test_276,missed,"In late 2021, Royal Mail reported parcel delays in parts of the UK because of COVID-related staff absences and high pre-Christmas volumes."
+test_339,missed,
+test_356,missed,
+test_378,missed,
+test_451,missed,"Hospitality means jobs in restaurants, bars, cafes and hotels. The festive season before Christmas is their busiest period of the year."
+test_598,missed,"In December 2021 the Omicron COVID variant was spreading quickly in the UK. In the same weeks, news reports revealed that Downing Street staff had taken part in a Christmas quiz over Zoom in December 2020, when COVID rules restricted gatherings, and this became a major political story."
+test_673,missed,"In December 2021, news reports revealed that staff at Downing Street, the office of Prime Minister Boris Johnson, had held Christmas parties in 2020 while COVID rules banned such gatherings."
+test_689,missed,"In October 2021 the UK government ended a £20-per-week increase to Universal Credit, a benefit for low-income households. In January 2022, the government was reported to be writing off about £4.3 billion lost to fraud in COVID business-support schemes."
+test_767,missed,
+test_871,missed,"In late 2021 the UK government urged adults to get a third COVID vaccine dose (a booster), often called a 'jab' in British English."
+test_948,missed,"In December 2021, cases of the Omicron COVID variant were rising quickly in the UK."
+test_971,missed,"James Franklin is the head football coach of Penn State University. In November 2021 Penn State gave him a 10-year contract extension worth about $75 million, after a 7-5 regular season."
+test_982,missed,
+test_1000,missed,"Tesco is the largest supermarket chain in the UK. It mainly sells food and household goods."
+test_1011,missed,
+test_1069,missed,"Joe Biden became US President in January 2021. By late 2021 his approval rating in polls had fallen to around 40 percent."
+test_1119,missed,"Everton is an English Premier League football club. In late 2021 Everton went through a long run of matches without a win and dropped into the lower half of the league table."
+test_1128,missed,"Boris Johnson was the UK Prime Minister and leader of the Conservative Party. In late 2021, news reports covered a lobbying case involving Conservative MP Owen Paterson and parties held at Downing Street during lockdown."
+test_1186,missed,"Liverpool FC is an English Premier League football club. In December 2021 it was one of the top teams in the league."
+test_1197,missed,
+test_1251,missed,"In December 2021, Omicron COVID cases in the UK rose sharply and reached record daily numbers in the weeks before Christmas."
+test_1287,missed,"West Ham and Chelsea are London football clubs in the Premier League. On 4 December 2021 West Ham beat Chelsea 3-2. West Ham were having a strong season and were near the top four of the league."
+test_1335,missed,
+test_1350,missed,
+test_1371,missed,"ITV is a UK television channel. Police detective dramas are among its most frequently broadcast programmes."
+test_220,control,
+test_1212,control,
+test_515,control,
+test_1134,control,
+test_565,control,"On 8 December 2021, Prime Minister Boris Johnson announced 'Plan B' COVID measures in England. The same week, a video emerged of his staff joking about a Downing Street Christmas party held during lockdown in 2020."
+test_874,control,
+test_139,control,
+test_1058,control,
+test_1026,control,"Joe Root was the captain of the England cricket team during the 2021-22 Ashes series in Australia. England lost the first Test of the series by nine wickets."
+test_1143,control,
+test_27,control,
+test_671,control,
+test_1161,control,
+test_1068,control,
+test_1028,control,
+test_1257,control,
+test_397,control,
+test_497,control,"Chase Claypool is an American football wide receiver who played for the Pittsburgh Steelers in the NFL."
+test_648,control,
+test_129,control,"In 2021, social media posts claimed that athletes were collapsing because of COVID vaccines. Health authorities said there was no evidence of an increase in such events."
